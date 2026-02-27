@@ -1,0 +1,166 @@
+{
+  "pattern_switching": {
+    "poolA": {
+      "id": "pattern-A",
+      "pool": "A",
+      "sequence": [3, 6, 9, 2, 7, 8, 4, 10, 1, 5],
+      "rules": [
+        {
+          "range": "1-5",
+          "rule": "Odd / Even",
+          "description": "Classify numbers as odd or even"
+        },
+        {
+          "range": "6-10",
+          "rule": "High (>5) / Low (≤5)",
+          "description": "Classify numbers as high (greater than 5) or low (5 and below)"
+        }
+      ],
+      "ruleChangeAfter": 5,
+      "metricFocus": "error spike after rule change"
+    },
+    "poolB": {
+      "id": "pattern-B",
+      "pool": "B",
+      "sequence": [4, 1, 8, 5, 2, 9, 6, 3, 10, 7],
+      "rules": [
+        {
+          "range": "1-5",
+          "rule": "Odd / Even",
+          "description": "Classify numbers as odd or even"
+        },
+        {
+          "range": "6-10",
+          "rule": "High (>5) / Low (≤5)",
+          "description": "Classify numbers as high (greater than 5) or low (5 and below)"
+        }
+      ],
+      "ruleChangeAfter": 5,
+      "metricFocus": "error spike after rule change"
+    },
+    "poolC": {
+      "id": "pattern-C",
+      "pool": "C",
+      "sequence": [7, 2, 6, 9, 4, 1, 8, 5, 10, 3],
+      "rules": [
+        {
+          "range": "1-5",
+          "rule": "Odd / Even",
+          "description": "Classify numbers as odd or even"
+        },
+        {
+          "range": "6-10",
+          "rule": "High (>5) / Low (≤5)",
+          "description": "Classify numbers as high (greater than 5) or low (5 and below)"
+        }
+      ],
+      "ruleChangeAfter": 5,
+      "metricFocus": "error spike after rule change"
+    }
+  },
+  "memory_recall": {
+    "poolA": {
+      "id": "memory-A",
+      "pool": "A",
+      "displayTime": 5000,
+      "sequence": [6, 2, 9, 4, 7],
+      "recallType": "same order",
+      "metricFocus": "recall accuracy + delay"
+    },
+    "poolB": {
+      "id": "memory-B",
+      "pool": "B",
+      "displayTime": 5000,
+      "sequence": ["A", 5, "D", 9, "F"],
+      "recallType": "same order",
+      "metricFocus": "recall accuracy + delay"
+    },
+    "poolC": {
+      "id": "memory-C",
+      "pool": "C",
+      "displayTime": 5000,
+      "sequence": [8, "C", 3, "M", 6],
+      "recallType": "reverse order",
+      "expectedRecall": [6, "M", 3, "C", 8],
+      "metricFocus": "recall accuracy + delay"
+    }
+  },
+  "distraction": {
+    "poolA": {
+      "id": "distraction-A",
+      "pool": "A",
+      "items": [
+        {"text": "READY", "isTarget": false},
+        {"text": "TARGET", "isTarget": true},
+        {"text": "NOISE", "isTarget": false},
+        {"text": "FOCUS", "isTarget": false},
+        {"text": "TARGET", "isTarget": true},
+        {"text": "WAIT", "isTarget": false},
+        {"text": "TARGET", "isTarget": true}
+      ],
+      "metricFocus": "false clicks + reaction time"
+    },
+    "poolB": {
+      "id": "distraction-B",
+      "pool": "B",
+      "items": [
+        {"text": "START", "isTarget": false},
+        {"text": "DISTRACTOR", "isTarget": false},
+        {"text": "TARGET", "isTarget": true},
+        {"text": "BLINK", "isTarget": false},
+        {"text": "TARGET", "isTarget": true},
+        {"text": "STOP", "isTarget": false}
+      ],
+      "metricFocus": "false clicks + reaction time"
+    },
+    "poolC": {
+      "id": "distraction-C",
+      "pool": "C",
+      "items": [
+        {"text": "LOOK", "isTarget": false},
+        {"text": "TARGET", "isTarget": true},
+        {"text": "IGNORE", "isTarget": false},
+        {"text": "IGNORE", "isTarget": false},
+        {"text": "TARGET", "isTarget": true},
+        {"text": "FOCUS", "isTarget": false},
+        {"text": "TARGET", "isTarget": true}
+      ],
+      "metricFocus": "false clicks + reaction time"
+    }
+  },
+  "speed_accuracy": {
+    "poolA": {
+      "id": "speed-A",
+      "pool": "A",
+      "problems": [
+        {"question": "5 + 3 = ?", "answer": 8},
+        {"question": "12 + 8 = ?", "answer": 20},
+        {"question": "15 - 7 = ?", "answer": 8},
+        {"question": "9 + 6 = ?", "answer": 15}
+      ],
+      "metricFocus": "correct-under-time-pressure"
+    },
+    "poolB": {
+      "id": "speed-B",
+      "pool": "B",
+      "problems": [
+        {"question": "7 + 5 = ?", "answer": 12},
+        {"question": "14 - 6 = ?", "answer": 8},
+        {"question": "8 + 9 = ?", "answer": 17},
+        {"question": "20 - 5 = ?", "answer": 15}
+      ],
+      "metricFocus": "correct-under-time-pressure"
+    },
+    "poolC": {
+      "id": "speed-C",
+      "pool": "C",
+      "problems": [
+        {"question": "6 + 4 = ?", "answer": 10},
+        {"question": "18 - 9 = ?", "answer": 9},
+        {"question": "11 + 7 = ?", "answer": 18},
+        {"question": "16 - 8 = ?", "answer": 8}
+      ],
+      "metricFocus": "correct-under-time-pressure"
+    }
+  }
+}

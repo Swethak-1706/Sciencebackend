@@ -1,0 +1,392 @@
+[
+  {
+    "id": "scenario-set-1-q1",
+    "set": 1,
+    "category": "Time & Priorities",
+    "text": "You have an exam tomorrow, but your friend asks for help with homework tonight. What should you do?",
+    "options": [
+      "Ignore your exam and help fully",
+      "Study first, then help for a short time",
+      "Refuse to help completely",
+      "Stay awake all night for both"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-1-q2",
+    "set": 1,
+    "category": "Time & Priorities",
+    "text": "Your online class overlaps with a sports practice you value. What is the best decision?",
+    "options": [
+      "Skip class daily",
+      "Skip sports permanently",
+      "Attend class and reschedule practice if possible",
+      "Do neither"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": "scenario-set-1-q3",
+    "set": 1,
+    "category": "Time & Priorities",
+    "text": "You realize you misunderstood an assignment deadline. What should you do first?",
+    "options": [
+      "Panic",
+      "Blame the teacher",
+      "Check instructions and clarify with teacher",
+      "Ignore it"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": "scenario-set-2-q1",
+    "set": 2,
+    "category": "Group Work & Responsibility",
+    "text": "In a group project, one member is not contributing. What's the best step?",
+    "options": [
+      "Complain to everyone",
+      "Do all the work yourself",
+      "Talk privately and divide tasks clearly",
+      "Remove them immediately"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": "scenario-set-2-q2",
+    "set": 2,
+    "category": "Group Work & Responsibility",
+    "text": "Your group wants to submit copied content to finish fast. What should you do?",
+    "options": [
+      "Agree to avoid conflict",
+      "Report them immediately",
+      "Explain risks and suggest original work",
+      "Stay silent"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-2-q3",
+    "set": 2,
+    "category": "Group Work & Responsibility",
+    "text": "A teammate submits work late repeatedly. What's logical?",
+    "options": [
+      "Ignore it",
+      "Get angry publicly",
+      "Set clear deadlines and reminders",
+      "Quit the group"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": "scenario-set-3-q1",
+    "set": 3,
+    "category": "Stress & Emotions",
+    "text": "You feel anxious before a test. What is the best response?",
+    "options": [
+      "Avoid the test",
+      "Panic",
+      "Take deep breaths and revise key points",
+      "Overthink mistakes"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": "scenario-set-3-q2",
+    "set": 3,
+    "category": "Stress & Emotions",
+    "text": "You receive lower marks than expected. What should you do first?",
+    "options": [
+      "Feel hopeless",
+      "Compare with others",
+      "Review mistakes and learn from them",
+      "Blame luck"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": "scenario-set-3-q3",
+    "set": 3,
+    "category": "Stress & Emotions",
+    "text": "A classmate mocks your performance. What is the best reaction?",
+    "options": [
+      "Insult back",
+      "Fight",
+      "Stay calm and focus on improvement",
+      "Quit trying"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-4-q1",
+    "set": 4,
+    "category": "Ethics & Honesty",
+    "text": "You notice an answer sheet left open during an exam. What should you do?",
+    "options": [
+      "Copy answers",
+      "Ignore rules",
+      "Focus on your own paper",
+      "Share answers"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": "scenario-set-4-q2",
+    "set": 4,
+    "category": "Ethics & Honesty",
+    "text": "Your friend asks you to lie for them. What is logical?",
+    "options": [
+      "Lie to help",
+      "Refuse rudely",
+      "Explain politely why you can't lie",
+      "Tell everyone"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": "scenario-set-4-q3",
+    "set": 4,
+    "category": "Ethics & Honesty",
+    "text": "You accidentally get extra marks due to an error. What should you do?",
+    "options": [
+      "Stay silent",
+      "Celebrate",
+      "Inform the teacher calmly",
+      "Brag about it"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": "scenario-set-5-q1",
+    "set": 5,
+    "category": "Planning & Problem Solving",
+    "text": "You have 3 subjects to study and limited time. What should you do?",
+    "options": [
+      "Study randomly",
+      "Study only favorites",
+      "Make a priority-based study plan",
+      "Watch videos"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-5-q2",
+    "set": 5,
+    "category": "Planning & Problem Solving",
+    "text": "Your revision plan fails one day. What's next?",
+    "options": [
+      "Give up",
+      "Panic",
+      "Adjust the plan and continue",
+      "Ignore revision"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": "scenario-set-5-q3",
+    "set": 5,
+    "category": "Planning & Problem Solving",
+    "text": "You don't understand a topic. What's the best step?",
+    "options": [
+      "Skip it",
+      "Memorize blindly",
+      "Ask for help or use reliable resources",
+      "Guess in exam"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": "scenario-set-6-q1",
+    "set": 6,
+    "category": "Leadership & Initiative",
+    "text": "No one in your group is taking charge. What should you do?",
+    "options": [
+      "Stay silent",
+      "Complain later",
+      "Take initiative and organize tasks",
+      "Leave"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": "scenario-set-6-q2",
+    "set": 6,
+    "category": "Leadership & Initiative",
+    "text": "A junior asks for guidance. What is logical?",
+    "options": [
+      "Ignore",
+      "Scold",
+      "Help briefly and guide them properly",
+      "Do their work"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-6-q3",
+    "set": 6,
+    "category": "Leadership & Initiative",
+    "text": "Your idea is rejected. What's the best response?",
+    "options": [
+      "Get angry",
+      "Stop participating",
+      "Listen to feedback and improve it",
+      "Insist aggressively"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": "scenario-set-7-q1",
+    "set": 7,
+    "category": "Digital Responsibility",
+    "text": "You receive fake news in a group chat. What should you do?",
+    "options": [
+      "Forward it",
+      "Ignore it",
+      "Verify before sharing or warn others",
+      "Panic"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": "scenario-set-7-q2",
+    "set": 7,
+    "category": "Digital Responsibility",
+    "text": "Someone posts a rude comment online. What's best?",
+    "options": [
+      "Reply angrily",
+      "Share it",
+      "Report/block and stay calm",
+      "Start an argument"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": "scenario-set-7-q3",
+    "set": 7,
+    "category": "Digital Responsibility",
+    "text": "You are distracted by your phone while studying. What should you do?",
+    "options": [
+      "Keep checking",
+      "Give up studying",
+      "Keep phone away during study time",
+      "Multitask"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-8-q1",
+    "set": 8,
+    "category": "Decision Making",
+    "text": "Two tests are on the same day. What's the best action?",
+    "options": [
+      "Ignore one",
+      "Panic",
+      "Prepare both with a balanced plan",
+      "Guess answers"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": "scenario-set-8-q2",
+    "set": 8,
+    "category": "Decision Making",
+    "text": "You made a mistake in a competition. What next?",
+    "options": [
+      "Quit",
+      "Blame team",
+      "Learn and perform better next time",
+      "Hide mistake"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": "scenario-set-8-q3",
+    "set": 8,
+    "category": "Decision Making",
+    "text": "You feel tired but have a deadline. What's logical?",
+    "options": [
+      "Push without rest",
+      "Quit",
+      "Take a short break and continue",
+      "Sleep fully"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": "scenario-set-9-q1",
+    "set": 9,
+    "category": "Social Intelligence",
+    "text": "A friend is upset but not talking. What should you do?",
+    "options": [
+      "Force them",
+      "Ignore",
+      "Give space and offer support",
+      "Tell others"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-9-q2",
+    "set": 9,
+    "category": "Social Intelligence",
+    "text": "You disagree with a classmate's idea. What's best?",
+    "options": [
+      "Laugh",
+      "Argue loudly",
+      "Respectfully share your viewpoint",
+      "Stay silent always"
+    ],
+    "correct_option": 1
+  },
+  {
+    "id": "scenario-set-9-q3",
+    "set": 9,
+    "category": "Social Intelligence",
+    "text": "Someone else gets credit for your work. What should you do?",
+    "options": [
+      "Shout",
+      "Fight",
+      "Calmly explain the situation to teacher",
+      "Spread rumors"
+    ],
+    "correct_option": 2
+  },
+  {
+    "id": "scenario-set-10-q1",
+    "set": 10,
+    "category": "Self-Improvement",
+    "text": "You are weak in one subject. What should you do?",
+    "options": [
+      "Avoid it",
+      "Accept failure",
+      "Practice more and seek help",
+      "Blame syllabus"
+    ],
+    "correct_option": 3
+  },
+  {
+    "id": "scenario-set-10-q2",
+    "set": 10,
+    "category": "Self-Improvement",
+    "text": "You fail to reach a goal. What's logical?",
+    "options": [
+      "Quit trying",
+      "Feel ashamed",
+      "Analyze mistakes and try again",
+      "Compare with others"
+    ],
+    "correct_option": 0
+  },
+  {
+    "id": "scenario-set-10-q3",
+    "set": 10,
+    "category": "Self-Improvement",
+    "text": "You want to improve daily habits. What should you do first?",
+    "options": [
+      "Change everything at once",
+      "Wait for motivation",
+      "Start with small consistent steps",
+      "Copy others"
+    ],
+    "correct_option": 1
+  }
+]

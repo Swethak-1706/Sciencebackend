@@ -1,0 +1,542 @@
+[
+  {
+    "id": "lr-set-1-q1",
+    "difficulty": "easy",
+    "category": "pattern",
+    "set": 1,
+    "text": "2, 4, 6, ?",
+    "options": ["6", "8", "10", "12"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-1-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 1,
+    "text": "Pen : Write :: Knife : ?",
+    "options": ["Stab", "Cut", "Sharp", "Metal"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-1-q3",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 1,
+    "text": "3, 6, 12, ?",
+    "options": ["18", "20", "24", "30"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-1-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 1,
+    "text": "Odd one: Square, Rectangle, Triangle, Cube",
+    "options": ["Square", "Rectangle", "Triangle", "Cube"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-1-q5",
+    "difficulty": "medium",
+    "category": "deductive",
+    "set": 1,
+    "text": "All dogs are animals. Some animals are pets. What can be inferred?",
+    "options": ["All dogs are pets", "No dogs are pets", "Some dogs may be pets", "Dogs are not animals"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-1-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 1,
+    "text": "Has keys but can't open locks",
+    "options": ["Lock", "Door", "Piano", "Safe"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-2-q1",
+    "difficulty": "easy",
+    "category": "pattern",
+    "set": 2,
+    "text": "5, 10, 15, ?",
+    "options": ["18", "20", "22", "25"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-2-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 2,
+    "text": "Shoes : Feet :: Gloves : ?",
+    "options": ["Arms", "Hands", "Fingers", "Legs"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-2-q3",
+    "difficulty": "easy",
+    "category": "pattern",
+    "set": 2,
+    "text": "A, C, E, ?",
+    "options": ["D", "F", "G", "H"],
+    "correct_option": 0
+  },
+  {
+    "id": "lr-set-2-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 2,
+    "text": "Odd one: Apple, Banana, Mango, Carrot",
+    "options": ["Apple", "Banana", "Mango", "Carrot"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-2-q5",
+    "difficulty": "medium",
+    "category": "deductive",
+    "set": 2,
+    "text": "All A are B. All B are C. What can be inferred?",
+    "options": ["All C are A", "All A are C", "No A are C", "Some A are not C"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-2-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 2,
+    "text": "Has hands but can't clap",
+    "options": ["Statue", "Clock", "Robot", "Doll"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-3-q1",
+    "difficulty": "easy",
+    "category": "pattern",
+    "set": 3,
+    "text": "1, 3, 5, ?",
+    "options": ["6", "7", "8", "9"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-3-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 3,
+    "text": "Bird : Fly :: Fish : ?",
+    "options": ["Walk", "Swim", "Dive", "Bubble"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-3-q3",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 3,
+    "text": "2, 6, 18, ?",
+    "options": ["36", "48", "54", "60"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-3-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 3,
+    "text": "Odd one: Cat, Dog, Cow, Chair",
+    "options": ["Cat", "Dog", "Cow", "Chair"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-3-q5",
+    "difficulty": "medium",
+    "category": "deductive",
+    "set": 3,
+    "text": "Some books are pens. All pens are tools. What can be inferred?",
+    "options": ["All books are tools", "No books are tools", "Some books may be tools", "All pens are books"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-3-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 3,
+    "text": "Gets wetter the more it dries",
+    "options": ["Soap", "Towel", "Cloth", "Paper"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-4-q1",
+    "difficulty": "easy",
+    "category": "pattern",
+    "set": 4,
+    "text": "10, 20, ?",
+    "options": ["25", "30", "35", "40"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-4-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 4,
+    "text": "Eye : See :: Ear : ?",
+    "options": ["Taste", "Hear", "Feel", "Smell"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-4-q3",
+    "difficulty": "easy",
+    "category": "pattern",
+    "set": 4,
+    "text": "B, D, F, ?",
+    "options": ["G", "H", "I", "J"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-4-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 4,
+    "text": "Odd one: Circle, Square, Triangle, Cone",
+    "options": ["Circle", "Square", "Triangle", "Cone"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-4-q5",
+    "difficulty": "medium",
+    "category": "deductive",
+    "set": 4,
+    "text": "All roses are flowers. What can be inferred?",
+    "options": ["All flowers are roses", "Some flowers may be roses", "No flowers are roses", "Roses are not flowers"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-4-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 4,
+    "text": "Speaks without a mouth",
+    "options": ["Actor", "Echo", "Parrot", "Microphone"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-5-q1",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 5,
+    "text": "7, 14, ?",
+    "options": ["18", "21", "25", "28"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-5-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 5,
+    "text": "Car : Road :: Boat : ?",
+    "options": ["Shore", "Water", "Beach", "Sand"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-5-q3",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 5,
+    "text": "1, 4, 9, ?",
+    "options": ["14", "15", "16", "18"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-5-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 5,
+    "text": "Odd one: Gold, Silver, Iron, Wood",
+    "options": ["Gold", "Silver", "Iron", "Wood"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-5-q5",
+    "difficulty": "easy",
+    "category": "deductive",
+    "set": 5,
+    "text": "All humans breathe. Ravi is human. What follows?",
+    "options": ["Ravi does not breathe", "Ravi breathes", "Not all humans breathe", "Ravi is not human"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-5-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 5,
+    "text": "Comes once in a minute",
+    "options": ["Second", "Hour", "Letter M", "Day"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-6-q1",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 6,
+    "text": "9, 18, ?",
+    "options": ["24", "27", "30", "36"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-6-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 6,
+    "text": "Teacher : School :: Doctor : ?",
+    "options": ["Medicine", "Hospital", "Health", "Clinic"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-6-q3",
+    "difficulty": "hard",
+    "category": "pattern",
+    "set": 6,
+    "text": "4, 8, 16, ?",
+    "options": ["20", "24", "32", "40"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-6-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 6,
+    "text": "Odd one: Chair, Table, Bed, Pen",
+    "options": ["Chair", "Table", "Bed", "Pen"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-6-q5",
+    "difficulty": "medium",
+    "category": "deductive",
+    "set": 6,
+    "text": "If all X are Y, what can be inferred?",
+    "options": ["X may be Y", "X is Y", "Y is X", "No X are Y"],
+    "correct_option": 0
+  },
+  {
+    "id": "lr-set-6-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 6,
+    "text": "Travels world staying in corner",
+    "options": ["Airplane", "Ship", "Stamp", "Car"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-7-q1",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 7,
+    "text": "6, 12, ?",
+    "options": ["15", "18", "20", "24"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-7-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 7,
+    "text": "Cow : Milk :: Bee : ?",
+    "options": ["Sting", "Honey", "Wax", "Flower"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-7-q3",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 7,
+    "text": "A, D, G, ?",
+    "options": ["H", "I", "J", "K"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-7-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 7,
+    "text": "Odd one: Sun, Moon, Star, Lamp",
+    "options": ["Sun", "Moon", "Star", "Lamp"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-7-q5",
+    "difficulty": "easy",
+    "category": "deductive",
+    "set": 7,
+    "text": "All cats are mammals. What follows?",
+    "options": ["All mammals are cats", "Cats are mammals", "No cats are mammals", "Cats are not animals"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-7-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 7,
+    "text": "Grows but not alive",
+    "options": ["Plant", "Fire", "Animal", "Tree"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-8-q1",
+    "difficulty": "easy",
+    "category": "pattern",
+    "set": 8,
+    "text": "4, 8, ?",
+    "options": ["10", "12", "14", "16"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-8-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 8,
+    "text": "Knife : Cut :: Pen : ?",
+    "options": ["Draw", "Write", "Color", "Mark"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-8-q3",
+    "difficulty": "hard",
+    "category": "pattern",
+    "set": 8,
+    "text": "5, 25, ?",
+    "options": ["50", "100", "125", "150"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-8-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 8,
+    "text": "Odd one: Bus, Car, Train, Tree",
+    "options": ["Bus", "Car", "Train", "Tree"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-8-q5",
+    "difficulty": "medium",
+    "category": "deductive",
+    "set": 8,
+    "text": "Some students are smart. What may be inferred?",
+    "options": ["All students are smart", "Some may not be smart", "All may be smart", "No students are smart"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-8-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 8,
+    "text": "Has face and hands",
+    "options": ["Person", "Clock", "Robot", "Statue"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-9-q1",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 9,
+    "text": "11, 22, ?",
+    "options": ["30", "33", "35", "44"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-9-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 9,
+    "text": "Fish : Water :: Bird : ?",
+    "options": ["Sky", "Air", "Cloud", "Wind"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-9-q3",
+    "difficulty": "medium",
+    "category": "pattern",
+    "set": 9,
+    "text": "100, 90, 80, ?",
+    "options": ["60", "70", "75", "80"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-9-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 9,
+    "text": "Odd one: Red, Blue, Green, Circle",
+    "options": ["Red", "Blue", "Green", "Circle"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-9-q5",
+    "difficulty": "easy",
+    "category": "deductive",
+    "set": 9,
+    "text": "All pens are tools. What follows?",
+    "options": ["All tools are pens", "Pens are tools", "No pens are tools", "Tools are not pens"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-9-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 9,
+    "text": "No body but alive with wind",
+    "options": ["Soul", "Echo", "Wind", "Ghost"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-10-q1",
+    "difficulty": "hard",
+    "category": "pattern",
+    "set": 10,
+    "text": "3, 9, ?",
+    "options": ["18", "25", "27", "30"],
+    "correct_option": 2
+  },
+  {
+    "id": "lr-set-10-q2",
+    "difficulty": "easy",
+    "category": "analytical",
+    "set": 10,
+    "text": "Sun : Day :: Moon : ?",
+    "options": ["Rise", "Night", "Star", "Dark"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-10-q3",
+    "difficulty": "hard",
+    "category": "pattern",
+    "set": 10,
+    "text": "2, 5, 10, ?",
+    "options": ["15", "17", "20", "25"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-10-q4",
+    "difficulty": "easy",
+    "category": "spatial",
+    "set": 10,
+    "text": "Odd one: Laptop, Mouse, Keyboard, Bottle",
+    "options": ["Laptop", "Mouse", "Keyboard", "Bottle"],
+    "correct_option": 3
+  },
+  {
+    "id": "lr-set-10-q5",
+    "difficulty": "hard",
+    "category": "deductive",
+    "set": 10,
+    "text": "If A>B and B>C, what follows?",
+    "options": ["C>A", "A>C", "B>A", "C>B"],
+    "correct_option": 1
+  },
+  {
+    "id": "lr-set-10-q6",
+    "difficulty": "easy",
+    "category": "verbal",
+    "set": 10,
+    "text": "Has branches but no leaves",
+    "options": ["Tree", "Bank", "Bush", "Flower"],
+    "correct_option": 1
+  }
+]
